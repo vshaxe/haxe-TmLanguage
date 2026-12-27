@@ -1,0 +1,282 @@
+original file
+-----------------------------------
+2 natives
+	@235 native std@alloc_array (type,i32):array
+	@484 native ?std@mem_compact (dyn,array(dyn),i32,ref(i32)):dyn
+1 functions
+	fun@44(2Ch) (array2.Foo,array.Foo,array(array(i32))):void
+		r0 array2.Foo
+		r1 array(array(i32))
+		.18    @5 call 5, std@alloc_array(7,4)
+		.19    @11 call 10, ?std@mem_compact(0,5,4,11)
+0 objects protos
+
+-----------------------------------
+
+>2 natives
+ ^
+ source.hlcode constant.numeric.hlcode
+  ^
+  source.hlcode
+   ^^^^^^^
+   source.hlcode keyword.hlcode
+>	@235 native std@alloc_array (type,i32):array
+ ^
+ source.hlcode
+  ^^^^
+  source.hlcode constant.language.hlcode
+      ^
+      source.hlcode
+       ^^^^^^
+       source.hlcode keyword.hlcode
+             ^
+             source.hlcode
+              ^^^^^^^^^^^^^^^
+              source.hlcode support.function.hlcode
+                             ^
+                             source.hlcode
+                              ^
+                              source.hlcode punctuation.definition.typeparams.begin.hlcode
+                               ^^^^
+                               source.hlcode entity.name.type.hlcode
+                                   ^
+                                   source.hlcode operator.hlcode
+                                    ^^^
+                                    source.hlcode entity.name.type.hlcode
+                                       ^
+                                       source.hlcode punctuation.definition.typeparams.end.hlcode
+                                        ^
+                                        source.hlcode operator.hlcode
+                                         ^^^^^
+                                         source.hlcode entity.name.type.hlcode
+>	@484 native ?std@mem_compact (dyn,array(dyn),i32,ref(i32)):dyn
+ ^
+ source.hlcode
+  ^^^^
+  source.hlcode constant.language.hlcode
+      ^
+      source.hlcode
+       ^^^^^^
+       source.hlcode keyword.hlcode
+             ^
+             source.hlcode
+              ^^^^^^^^^^^^^^^^
+              source.hlcode support.function.hlcode
+                              ^
+                              source.hlcode
+                               ^
+                               source.hlcode punctuation.definition.typeparams.begin.hlcode
+                                ^^^
+                                source.hlcode entity.name.type.hlcode
+                                   ^
+                                   source.hlcode operator.hlcode
+                                    ^^^^^
+                                    source.hlcode entity.name.type.hlcode
+                                         ^
+                                         source.hlcode punctuation.definition.typeparams.begin.hlcode
+                                          ^^^
+                                          source.hlcode entity.name.type.hlcode
+                                             ^
+                                             source.hlcode punctuation.definition.typeparams.end.hlcode
+                                              ^
+                                              source.hlcode operator.hlcode
+                                               ^^^
+                                               source.hlcode entity.name.type.hlcode
+                                                  ^
+                                                  source.hlcode operator.hlcode
+                                                   ^^^
+                                                   source.hlcode entity.name.type.hlcode
+                                                      ^
+                                                      source.hlcode punctuation.definition.typeparams.begin.hlcode
+                                                       ^^^
+                                                       source.hlcode entity.name.type.hlcode
+                                                          ^
+                                                          source.hlcode punctuation.definition.typeparams.end.hlcode
+                                                           ^
+                                                           source.hlcode punctuation.definition.typeparams.end.hlcode
+                                                            ^
+                                                            source.hlcode operator.hlcode
+                                                             ^^^
+                                                             source.hlcode entity.name.type.hlcode
+>1 functions
+ ^
+ source.hlcode constant.numeric.hlcode
+  ^
+  source.hlcode
+   ^^^^^^^^^
+   source.hlcode keyword.hlcode
+>	fun@44(2Ch) (array2.Foo,array.Foo,array(array(i32))):void
+ ^
+ source.hlcode
+  ^^^
+  source.hlcode keyword.hlcode
+     ^^^
+     source.hlcode support.function.hlcode
+        ^
+        source.hlcode punctuation.definition.param.begin.hlcode
+         ^^^
+         source.hlcode constant.numeric.hlcode
+            ^
+            source.hlcode punctuation.definition.param.end.hlcode
+             ^
+             source.hlcode
+              ^
+              source.hlcode punctuation.definition.typeparams.begin.hlcode
+               ^^^^^^
+               source.hlcode entity.name.type.hlcode
+                     ^
+                     source.hlcode operator.hlcode
+                      ^^^
+                      source.hlcode entity.name.type.hlcode
+                         ^
+                         source.hlcode operator.hlcode
+                          ^^^^^
+                          source.hlcode entity.name.type.hlcode
+                               ^
+                               source.hlcode operator.hlcode
+                                ^^^
+                                source.hlcode entity.name.type.hlcode
+                                   ^
+                                   source.hlcode operator.hlcode
+                                    ^^^^^
+                                    source.hlcode entity.name.type.hlcode
+                                         ^
+                                         source.hlcode punctuation.definition.typeparams.begin.hlcode
+                                          ^^^^^
+                                          source.hlcode entity.name.type.hlcode
+                                               ^
+                                               source.hlcode punctuation.definition.typeparams.begin.hlcode
+                                                ^^^
+                                                source.hlcode entity.name.type.hlcode
+                                                   ^
+                                                   source.hlcode punctuation.definition.typeparams.end.hlcode
+                                                    ^
+                                                    source.hlcode punctuation.definition.typeparams.end.hlcode
+                                                     ^
+                                                     source.hlcode punctuation.definition.typeparams.end.hlcode
+                                                      ^
+                                                      source.hlcode operator.hlcode
+                                                       ^^^^
+                                                       source.hlcode entity.name.type.hlcode
+>		r0 array2.Foo
+ ^^
+ source.hlcode
+   ^
+   source.hlcode keyword.hlcode
+    ^
+    source.hlcode constant.numeric.hlcode
+     ^
+     source.hlcode
+      ^^^^^^
+      source.hlcode entity.name.type.hlcode
+            ^
+            source.hlcode operator.hlcode
+             ^^^
+             source.hlcode entity.name.type.hlcode
+>		r1 array(array(i32))
+ ^^
+ source.hlcode
+   ^
+   source.hlcode keyword.hlcode
+    ^
+    source.hlcode constant.numeric.hlcode
+     ^
+     source.hlcode
+      ^^^^^
+      source.hlcode entity.name.type.hlcode
+           ^
+           source.hlcode punctuation.definition.typeparams.begin.hlcode
+            ^^^^^
+            source.hlcode entity.name.type.hlcode
+                 ^
+                 source.hlcode punctuation.definition.typeparams.begin.hlcode
+                  ^^^
+                  source.hlcode entity.name.type.hlcode
+                     ^
+                     source.hlcode punctuation.definition.typeparams.end.hlcode
+                      ^
+                      source.hlcode punctuation.definition.typeparams.end.hlcode
+>		.18    @5 call 5, std@alloc_array(7,4)
+ ^^
+ source.hlcode
+   ^^^
+   source.hlcode string.hlcode
+      ^^^^
+      source.hlcode
+          ^^
+          source.hlcode constant.numeric.hlcode
+            ^
+            source.hlcode
+             ^^^^
+             source.hlcode keyword.hlcode
+                 ^
+                 source.hlcode
+                  ^
+                  source.hlcode variable.hlcode
+                   ^
+                   source.hlcode operator.hlcode
+                    ^
+                    source.hlcode
+                     ^^^^^^^^^^^^^^^
+                     source.hlcode support.function.hlcode
+                                    ^
+                                    source.hlcode punctuation.definition.params.begin.hlcode
+                                     ^
+                                     source.hlcode variable.hlcode
+                                      ^
+                                      source.hlcode operator.hlcode
+                                       ^
+                                       source.hlcode variable.hlcode
+                                        ^
+                                        source.hlcode punctuation.definition.params.end.hlcode
+>		.19    @11 call 10, ?std@mem_compact(0,5,4,11)
+ ^^
+ source.hlcode
+   ^^^
+   source.hlcode string.hlcode
+      ^^^^
+      source.hlcode
+          ^^^
+          source.hlcode constant.numeric.hlcode
+             ^
+             source.hlcode
+              ^^^^
+              source.hlcode keyword.hlcode
+                  ^
+                  source.hlcode
+                   ^^
+                   source.hlcode variable.hlcode
+                     ^
+                     source.hlcode operator.hlcode
+                      ^
+                      source.hlcode
+                       ^^^^^^^^^^^^^^^^
+                       source.hlcode support.function.hlcode
+                                       ^
+                                       source.hlcode punctuation.definition.params.begin.hlcode
+                                        ^
+                                        source.hlcode variable.hlcode
+                                         ^
+                                         source.hlcode operator.hlcode
+                                          ^
+                                          source.hlcode variable.hlcode
+                                           ^
+                                           source.hlcode operator.hlcode
+                                            ^
+                                            source.hlcode variable.hlcode
+                                             ^
+                                             source.hlcode operator.hlcode
+                                              ^^
+                                              source.hlcode variable.hlcode
+                                                ^
+                                                source.hlcode punctuation.definition.params.end.hlcode
+>0 objects protos
+ ^
+ source.hlcode constant.numeric.hlcode
+  ^
+  source.hlcode
+   ^^^^^^^^^^^^^^
+   source.hlcode keyword.hlcode
+>
+ ^
+ source.hlcode

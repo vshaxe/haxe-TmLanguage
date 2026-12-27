@@ -37,6 +37,7 @@ function main() {
 	loadGrammar(registry, "haxe.tmLanguage").then(haxeGrammar -> {
 		testGrammar(haxeGrammar, ".hx");
 		loadGrammar(registry, "hxml.tmLanguage").then(hxmlGrammar -> testGrammar(hxmlGrammar, ".hxml"));
+		loadGrammar(registry, "hlcode.tmLanguage").then(hlcodeGrammar -> testGrammar(hlcodeGrammar, "hlcode.txt"));
 	});
 }
 

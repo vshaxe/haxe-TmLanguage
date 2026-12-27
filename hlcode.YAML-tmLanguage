@@ -79,7 +79,7 @@ patterns:
     "2": {name: keyword.hlcode}
   end: '^(?=\d+ functions)'
   patterns:
-  - match: '^\t(@\d+) (native) (\w+@\w+) (.*)$'
+  - match: '^\t(@\d+) (native) (\??\w+@\w+) (.*)$'
     captures:
       "1": {name: constant.language.hlcode}
       "2": {name: keyword.hlcode}
@@ -222,9 +222,7 @@ repository:
       - include: "#invalid"
   types:
     patterns:
-    - match: '(?:ui8|ui16|[if](?:32|64)|bool|bytes|string|void|array|dyn(?:obj)?|type)(?=\b)'
-      name: entity.name.type.hlcode
-    - begin: (ref|null)(\()
+    - begin: (ref|null|array)(\()
       beginCaptures:
         "1": {name: entity.name.type.hlcode}
         "2": {name: punctuation.definition.typeparams.begin.hlcode}
@@ -234,6 +232,8 @@ repository:
       patterns:
       - include: "#types"
       - include: "#invalid"
+    - match: '(?:ui8|ui16|[if](?:32|64)|bool|bytes|string|void|array|dyn(?:obj)?|type)(?![\w$.])'
+      name: entity.name.type.hlcode
     - match: '(abstract)(\()([a-zA-Z_$][\w$]*)(\))'
       captures:
         "1": {name: entity.name.type.hlcode}
@@ -400,7 +400,7 @@ repository:
       - match: ","
         name: operator.hlcode
       - include: "#invalid"
-    - begin: '(call) (\d+)(,) (\w+@\w+)(\()'
+    - begin: '(call) (\d+)(,) (\??\w+@\w+)(\()'
       beginCaptures:
         "1": {name: keyword.hlcode}
         "2": {name: variable.hlcode}
@@ -411,7 +411,7 @@ repository:
       endCaptures:
         "0": {name: punctuation.definition.params.end.hlcode}
       patterns:
-      - match: \d
+      - match: \d+
         name: variable.hlcode
       - match: ","
         name: operator.hlcode
