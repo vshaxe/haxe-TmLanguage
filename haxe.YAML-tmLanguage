@@ -673,13 +673,16 @@ repository:
     - include: '#global'
   parameter-name:
     patterns:
-    - match: \s*([_a-zA-Z]\w*)
-      captures:
-        '1': {name: variable.parameter.hx}
+    - include: '#keyword-as-identifier'
+    - match: \b[_a-zA-Z]\w*\b
+      name: variable.parameter.hx
     - include: '#global'
     - include: '#metadata'
     - include: '#operator-optional'
     - include: '#operator-rest'
+  keyword-as-identifier:
+    match: \b(?:abstract|break|case|cast|catch|class|continue|default|do|dynamic|else|enum|extends|extern|false|final|for|function|if|implements|import|in|inline|interface|macro|new|null|operator|overload|override|package|private|public|return|static|super|switch|this|throw|true|try|typedef|untyped|using|var|while)\b
+    name: keyword.other.hx
   operator-rest:
     match: '\.\.\.'
     name: keyword.operator.rest.hx
@@ -751,7 +754,10 @@ repository:
       '1': {name: storage.type.variable.hx}
     end: (?=$)|([_a-zA-Z]\w*)
     endCaptures:
-      '1': {name: variable.other.hx}
+      '1':
+        patterns:
+        - include: '#keyword-as-identifier'
+        - include: '#identifier-name'
     patterns:
     - include: '#operator-optional'
     - include: '#global'
@@ -762,7 +768,10 @@ repository:
       '0': {name: punctuation.separator.comma.hx}
     end: (?=;)|([_a-zA-Z]\w*)
     endCaptures:
-      '1': {name: variable.other.hx}
+      '1':
+        patterns:
+        - include: '#keyword-as-identifier'
+        - include: '#identifier-name'
     patterns:
     - include: '#global'
     - include: '#metadata'
