@@ -40,6 +40,7 @@ repository:
     - include: '#regex'
     - include: '#array'
     - include: '#constants'
+    - include: '#quoted-field-access'
     - include: '#strings'
     - include: '#metadata'
     - include: '#method'
@@ -319,7 +320,9 @@ repository:
     - include: '#global'
     - include: '#metadata'
     - include: '#method'
-    - include: '#variable'
+    - match: \b(var|final)\b
+      name: storage.type.variable.hx
+    - include: '#variable-accessors'
     - include: '#modifiers'
     - include: '#punctuation-comma'
     - include: '#punctuation-terminator'
@@ -327,6 +330,7 @@ repository:
     - include: '#typedef-extension'
     - include: '#typedef-simple-field-type-hint'
     - include: '#identifier-name'
+    - include: '#quoted-field'
     - include: '#strings'
   typedef-extension:
     begin: '>'
@@ -501,6 +505,12 @@ repository:
     - match: '@(param|exception|throws|deprecated|returns?|since|default|see|event)'
       captures:
         '0': {name: storage.type.class.javadoc}
+  quoted-field:
+    match: '"[_A-Za-z][_A-Za-z0-9]*"'
+    name: variable.other.hx
+  quoted-field-access:
+    match: (?<=\.)"[_A-Za-z][_A-Za-z0-9]*"
+    name: variable.other.hx
   strings:
     patterns:
     - begin: '"'

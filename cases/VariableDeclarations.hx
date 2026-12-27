@@ -7,6 +7,9 @@ var v:{ foo:Dynamic<Float> };
 var v/**/:/**/Foo/**/, /**/ b:Dynamic<Float> = a < b;
 var v:{ foo:Dynamic<Float>, "bar":String }, b, c:Foo = a < b;
 
+var options:{var ?"inline":Bool; final "default":Bool; final "var":Bool;};
+options."inline" = options."default" || options?."var";
+
 var v = {
     5;
 };
