@@ -54,12 +54,10 @@ class Foo<T> {}
 >@:op(A % B) function mod() {}
  ^
  source.hx punctuation.metadata.hx
-  ^
+  ^^^
   source.hx storage.modifier.metadata.hx
-   ^^
-   source.hx storage.modifier.metadata.hx meta.brace.round.hx
      ^
-     source.hx
+     source.hx meta.brace.round.hx
       ^
       source.hx variable.other.hx
        ^

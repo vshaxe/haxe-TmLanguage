@@ -230,12 +230,10 @@ var is:Int;
 >@:native(("" is String))
  ^
  source.hx punctuation.metadata.hx
-  ^
+  ^^^^^^^
   source.hx storage.modifier.metadata.hx
-   ^^^^^^
-   source.hx storage.modifier.metadata.hx meta.brace.round.hx
          ^
-         source.hx
+         source.hx meta.brace.round.hx
           ^
           source.hx meta.brace.round.hx
            ^
@@ -477,12 +475,10 @@ var is:Int;
 >@:native("" is String)
  ^
  source.hx punctuation.metadata.hx
-  ^
+  ^^^^^^^
   source.hx storage.modifier.metadata.hx
-   ^^^^^^
-   source.hx storage.modifier.metadata.hx meta.brace.round.hx
          ^
-         source.hx
+         source.hx meta.brace.round.hx
           ^
           source.hx string.quoted.double.hx punctuation.definition.string.begin.hx
            ^
