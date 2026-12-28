@@ -977,6 +977,12 @@ repository:
       '1': {name: meta.brace.round.hx}
     patterns:
     - include: '#block'
+    - begin: (?=\b(var|final)\b)
+      end: (?=[,)=])
+      patterns:
+      - include: '#variable-name'
+      - include: '#parameter-type-hint'
+      - include: '#block-contents'
     - include: '#block-contents'
   enum-constructor-call:
     # largely the same regex as #type-name
