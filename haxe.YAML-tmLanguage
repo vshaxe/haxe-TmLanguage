@@ -239,7 +239,9 @@ repository:
     patterns:
     - include: '#global'
     - include: '#metadata'
+    - include: '#type-parameters'
     - include: '#parameters'
+    - include: '#field-type-hint'
     - include: '#punctuation-terminator'
     - include: '#identifiers'
   interface:
@@ -329,7 +331,7 @@ repository:
     - include: '#punctuation-terminator'
     - include: '#operator-optional'
     - include: '#typedef-extension'
-    - include: '#typedef-simple-field-type-hint'
+    - include: '#field-type-hint'
     - include: '#identifier-name'
     - include: '#quoted-field'
     - include: '#strings'
@@ -338,7 +340,7 @@ repository:
     end: ',|$'
     patterns:
     - include: '#type'
-  typedef-simple-field-type-hint:
+  field-type-hint:
     begin: ':'
     beginCaptures:
       '0': {name: keyword.operator.type.annotation.hx}
