@@ -240,6 +240,7 @@ repository:
     - include: '#global'
     - include: '#metadata'
     - include: '#parameters'
+    - include: '#punctuation-terminator'
     - include: '#identifiers'
   interface:
     begin: (?=interface)

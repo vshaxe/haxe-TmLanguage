@@ -74,8 +74,8 @@ enum Item {
                                                     source.hx meta.enum.hx meta.block.hx meta.parameters.hx meta.block.hx punctuation.definition.block.end.hx
                                                      ^
                                                      source.hx meta.enum.hx meta.block.hx meta.parameters.hx punctuation.definition.parameters.end.hx
-                                                      ^^
-                                                      source.hx meta.enum.hx meta.block.hx
+                                                      ^
+                                                      source.hx meta.enum.hx meta.block.hx punctuation.terminator.hx
 >    @:json({ type: 'shield' }) Shield(shield:{armor:Int});
  ^^^^
  source.hx meta.enum.hx meta.block.hx
@@ -133,8 +133,8 @@ enum Item {
                                                         source.hx meta.enum.hx meta.block.hx meta.parameters.hx meta.block.hx punctuation.definition.block.end.hx
                                                          ^
                                                          source.hx meta.enum.hx meta.block.hx meta.parameters.hx punctuation.definition.parameters.end.hx
-                                                          ^^
-                                                          source.hx meta.enum.hx meta.block.hx
+                                                          ^
+                                                          source.hx meta.enum.hx meta.block.hx punctuation.terminator.hx
 >    @json("test") Staff(block:Float, ?magic:Int);
  ^^^^
  source.hx meta.enum.hx meta.block.hx
@@ -178,8 +178,8 @@ enum Item {
                                              source.hx meta.enum.hx meta.block.hx meta.parameters.hx support.class.builtin.hx
                                                 ^
                                                 source.hx meta.enum.hx meta.block.hx meta.parameters.hx punctuation.definition.parameters.end.hx
-                                                 ^^
-                                                 source.hx meta.enum.hx meta.block.hx
+                                                 ^
+                                                 source.hx meta.enum.hx meta.block.hx punctuation.terminator.hx
 >    Potion(effect:PotionEffect);
  ^^^^
  source.hx meta.enum.hx meta.block.hx
@@ -195,8 +195,8 @@ enum Item {
                    source.hx meta.enum.hx meta.block.hx meta.parameters.hx entity.name.type.hx
                                ^
                                source.hx meta.enum.hx meta.block.hx meta.parameters.hx punctuation.definition.parameters.end.hx
-                                ^^
-                                source.hx meta.enum.hx meta.block.hx
+                                ^
+                                source.hx meta.enum.hx meta.block.hx punctuation.terminator.hx
 >}
  ^
  source.hx meta.enum.hx meta.block.hx punctuation.definition.block.end.hx
