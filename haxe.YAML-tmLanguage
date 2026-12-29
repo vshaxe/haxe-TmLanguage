@@ -243,7 +243,8 @@ repository:
     - include: '#parameters'
     - include: '#field-type-hint'
     - include: '#punctuation-terminator'
-    - include: '#identifiers'
+    - match: \b[_A-Za-z]\w*\b
+      name: variable.other.enummember.hx
   interface:
     begin: (?=interface)
     end: (?<=\})|(;)
