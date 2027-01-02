@@ -1,0 +1,10 @@
+2 natives
+	@235 native std@alloc_array (type,i32):array
+	@484 native ?std@mem_compact (dyn,array(dyn),i32,ref(i32)):dyn
+1 functions
+	fun@44(2Ch) (array2.Foo,array.Foo,array(array(i32))):void
+		r0 array2.Foo
+		r1 array(array(i32))
+		.18    @5 call 5, std@alloc_array(7,4)
+		.19    @11 call 10, ?std@mem_compact(0,5,4,11)
+0 objects protos
